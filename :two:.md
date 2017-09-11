@@ -4,4 +4,4 @@
     puts 'bar'
   end
 ```
-:hart:
+:heart:
